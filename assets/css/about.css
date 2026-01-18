@@ -1,0 +1,163 @@
+.about-hero{
+    background-image: url('../images/about_hero.png');
+    height: 100vh;
+}
+.about-text{
+    background-color: rgba(0, 0, 0, 0.35);
+    height: 100vh;
+}
+.about-text h1{
+    font-family: Playfair Display;
+    font-size: 2.4rem;
+    font-weight: 600;
+    color: #FFFFFF;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+.about-text p{
+    font-size: 1rem;
+    font-family: Poppins;
+    font-weight: 300;
+    color: #F3F4F6;
+}
+.story_section{
+    background: linear-gradient(
+  135deg,
+  #FAF7F2 0%,
+  #F3EEE7 50%,
+  #FFFFFF 100%
+);
+
+}
+.bg-story{
+    background-color: transparent;
+}
+.story-header{
+    font-size: 2rem;
+    font-family: Playfair Display;
+    font-weight: 600;
+    color: #4d8d63;
+}
+.story-card{
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+}
+.story-img{
+    background-image: url('../images/about_story.png');
+    background-size: cover;
+    height: 70vh;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.story-detail h1{
+    color: #2e2e2e;
+    font-family: Playfair Display;
+    font-weight: 700;
+    font-size: 2.2rem;
+}
+.story-detail p{
+    color: #4A4A4A;
+    line-height: 1.7;
+    font-family: Poppins;
+    font-size: 1rem;
+}
+.story-card:hover{
+    transform: translateY(-5px);
+
+    background-position: 100% 50%;
+
+    box-shadow:
+    0 18px 45px rgba(127, 175, 144, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+@media(max-width: 768px){
+    .story-img{
+        height: 45vh;
+    }
+    .story-detail h1{
+        font-size: 1.2rem;
+    }
+    .story-detail p{
+        font-size: 0.5rem;
+    }
+}
+
+/* Values Section Cards */
+.values-section .card {
+  background-color: #ffffff;
+  border: 1px solid #E6DED2;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.values-section .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.08);
+}
+
+.values-section .card-header {
+  background-color: #FAF7F2;
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+  border-bottom: 1px solid #E6DED2;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2E2E2E;
+  padding: 18px;
+}
+.values-section .card-header i {
+  color: #7FAF90;
+  font-size: 1rem;
+}
+.values-section .card-body {
+  padding: 24px;
+}
+.values-section .blockquote p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 300;
+  line-height: 1.7;
+  color: #555555;
+  margin-bottom: 14px;
+}
+.values-section .blockquote-footer {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.8rem;
+  color: #888888;
+}
+.values-section .blockquote-footer cite {
+  color: #8B6F4E;
+  font-style: normal;
+}
+@media (max-width: 768px) {
+  .values-section .card-header {
+    font-size: 1rem;
+  }
+
+  .values-section .blockquote p {
+    font-size: 0.7rem;
+  }
+  .values-section .blockquote-footer{
+    font-size: 0.6rem;
+  }
+}
+
+.made-img{
+    background-image: url('../images/about_made.png');
+    background-size: cover;
+    height: 70vh;
+    border-radius: 10px;
+}
+@media (max-height: 768px){
+    .made-img{
+        height: 40vh;
+    }
+}
+
+.closing_statement{
+    font-family: Poppins;
+    font-size: 1rem;
+    color: #5A5A5A;
+    padding: 60px 0;
+}

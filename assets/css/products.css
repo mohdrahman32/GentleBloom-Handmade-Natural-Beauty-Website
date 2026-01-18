@@ -1,0 +1,521 @@
+html {
+  scroll-behavior: smooth;
+}
+
+/* =========================
+   PRODUCTS HEADER
+========================= */
+.product-header {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Height control */
+.product-header .carousel,
+.product-header .carousel-inner,
+.product-header .carousel-item {
+  height: 100vh;
+}
+
+/* Image fit */
+.product-header img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Overlay */
+.product-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.45);
+  z-index: 1;
+}
+
+/* Centered text */
+.product-header-content {
+  position: absolute;
+  inset:0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Title */
+.product-header-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 768px) {
+  .product-header-content h1 {
+    font-size: 2rem;
+  }
+}
+
+/* Subtitle */
+.product-header-content p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 1.6;
+  color: #F5F5F5;
+  max-width: 520px;
+  margin: 0;
+}
+
+/* =========================
+   CATEGORY NAVIGATOR
+========================= */
+.category{
+    background-color: transparent;
+    border: 1px solid #7FAF90;
+    color: #7FAF90;
+    border-radius: 30px;
+    font-family: Poppins;
+    font-size: 0.9rem;
+    font-weight: 400;
+    padding: 8px 22px;
+    transition: all 0.5s ease-in-out;
+}
+.category:hover{
+    transform: rotate(2deg);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+@media (max-width: 768px){
+    .category{
+        width: 100px;
+        font-size: 0.5rem;
+    }
+}
+
+/* =========================
+   SOAPS SECTION
+========================= */
+.soaps-section{
+    background-color: #FAF7F2;
+}
+.product-header{
+    font-family: Playfair Display;
+    font-size: 2.2rem;
+    font-weight: 500;
+    color: #4d8d63;
+}
+.product-para{
+    font-family: Poppins;
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.6;
+    color: #555555;
+}
+@media(max-width: 768px){
+    .product-header{
+        font-size: 1.5rem;
+    }
+    .product-para{
+        font-size: 0.6rem;
+    }
+}
+.product-card{
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+}
+.product-card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.08);
+}
+.pcard-title{
+    font-family: Playfair Display;
+    font-size: 1.2rem;
+    color: #2E2E2E; 
+}
+.pcard-text{
+    font-family: Poppins;
+    font-size: 0.7rem;
+    color: #555555;
+    font-weight: 300;
+    line-height: 1.5; 
+}
+.pcard-btn{
+    border-color: #7FAF90;
+    color: #7FAF90;
+    border-radius: 30px;
+    padding: 6px 20px;
+    font-size: 0.6rem;
+    font-weight: 500;
+}
+.pcard-btn:hover{
+    background-color: #7FAF90;
+    color: #FFFFFF;
+}
+@media(max-width: 425px){
+    .pcard-title{
+        font-size: 0.8rem;
+    }
+    .pcard-text{
+        font-size: 0.5rem;
+    }
+    .pcard-btn{
+        font-size: 0.4rem;
+    }
+}
+.modal-header{
+    background-color: #4d8d63;
+    overflow: hidden;
+}
+.modal-title{
+    font-size: 1.5rem;
+    font-family: Playfair Display;
+    font-weight: 600;
+    color: #FAF7F2;
+}
+.s-card{
+    border-radius: 10px;
+}
+.s-card img{
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.scard-title{
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #7FAF90;
+    margin-bottom: 6px;
+}
+.scard-text{
+    font-size: 0.95rem;
+    font-weight: 300;
+    line-height: 1.6;
+    color: #555555;
+    margin-bottom: 16px;
+}
+.ingredients{
+    background-color:#FAF7F2;
+    border:3px solid #7FAF90;
+    border-radius:8px;
+    font-size:0.9rem;
+    line-height: 1.6;
+    color:#2E2E2E;
+    text-transform:capitalize;
+}
+.benefits{
+    background-color: #FAF7F2;
+    color:#5F8F75;
+    border-radius:20px;
+    font-size: 0.8rem;
+}
+@media (max-width: 425px){
+    .scard-title{
+        font-size: 0.6rem;
+    }
+    .scard-text{
+        font-size: 0.7rem;
+    }
+    .ingredients{
+        font-size: 0.8rem;
+    }
+    .benefits{
+        font-size: 0.8rem;
+    }
+}
+
+/* =========================
+   SHAMPOOS SECTION
+========================= */
+.shampoo-section{
+    background-color: #F8FBFA;
+}
+.product-header{
+    font-family: Playfair Display;
+    font-size: 2.2rem;
+    font-weight: 500;
+    color: #4d8d63;
+}
+.product-para{
+    font-family: Poppins;
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.6;
+    color: #555555;
+}
+@media(max-width: 768px){
+    .product-header{
+        font-size: 1.5rem;
+    }
+    .product-para{
+        font-size: 0.6rem;
+    }
+}
+.product-card{
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+.product-card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.08);
+}
+.hairfall, .hairgrowth, .dandruff, .volume{
+    font-family: Poppins;
+    font-weight: 500;
+    padding: 4px 10px;
+}
+.hairfall{
+    background-color: #FFF1E8;
+    color: #B45309;
+}
+.dandruff{
+    background-color: #E8F4FF;
+    color: #2471A3;
+}
+.hairgrowth{
+    background-color: #E8F8F1;
+    color: #1E8449;
+}
+.volume{
+    background-color: #F3E8FF;
+    color: #6C3483;
+}
+.p2card-title{
+    font-family: Playfair Display;
+    font-size: 1rem;
+    color: #1F2937; 
+}
+.p2card-text{
+    font-family: Poppins;
+    font-size: 0.65rem;
+    color: #4B5563;
+    font-weight: 300;
+    line-height: 1.5; 
+}
+.p2card-btn{
+    background-color: #E6F4EF;
+    border-color: #7FAF90;
+    color: #065F46;
+    border-radius: 30px;
+    padding: 6px 20px;
+    font-size: 0.6rem;
+    font-weight: 500;
+}
+.p2card-btn:hover{
+    background-color: #7FAF90;
+    color: #FFFFFF;
+}
+@media(max-width: 425px){
+    .p2card-title{
+        font-size: 0.8rem;
+    }
+    .p2card-text{
+        font-size: 0.5rem;
+    }
+    .p2card-btn{
+        font-size: 0.4rem;
+    }
+    .badge{
+        font-size: 0.5rem;
+    }
+}
+.modal-header{
+    background-color: #4d8d63;
+    overflow: hidden;
+}
+.modal-title{
+    font-size: 1.5rem;
+    font-family: Playfair Display;
+    font-weight: 600;
+    color: #FAF7F2;
+}
+.s-card{
+    border-radius: 10px;
+}
+.s-card img{
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.scard-title{
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #7FAF90;
+    margin-bottom: 6px;
+}
+.scard-text{
+    font-size: 0.95rem;
+    font-weight: 300;
+    line-height: 1.6;
+    color: #555555;
+    margin-bottom: 16px;
+}
+.ingredients{
+    background-color:#FAF7F2;
+    border:3px solid #7FAF90;
+    border-radius:8px;
+    font-size:0.9rem;
+    line-height: 1.6;
+    color:#2E2E2E;
+    text-transform:capitalize;
+}
+.benefits{
+    background-color: #FAF7F2;
+    color:#5F8F75;
+    border-radius:20px;
+    font-size: 0.8rem;
+}
+@media (max-width: 425px){
+    .scard-title{
+        font-size: 0.6rem;
+    }
+    .scard-text{
+        font-size: 0.7rem;
+    }
+    .ingredients{
+        font-size: 0.8rem;
+    }
+    .benefits{
+        font-size: 0.8rem;
+    }
+}
+
+/* ================================
+   HAIR OIL SECTION
+================================ */
+
+.hair-oil-section {
+  background-color: #FDF8F3;
+  padding: 100px 0;
+}
+
+/* Mobile spacing */
+@media (max-width: 768px) {
+  .hair-oil-section {
+    padding: 70px 0;
+  }
+}
+
+/* IMAGE */
+.hair-oil-image {
+  max-width: 420px;
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+}
+
+/* LABEL */
+.hair-oil-label {
+  display: inline-block;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #8B6F4E;
+  margin-bottom: 14px;
+}
+
+/* TITLE */
+.hair-oil-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.6rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #2E2E2E;
+  margin-bottom: 22px;
+}
+
+@media (max-width: 768px) {
+  .hair-oil-title {
+    font-size: 2rem;
+  }
+}
+
+/* STORY */
+.hair-oil-story {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 1.7;
+  color: #5A4A3C;
+  max-width: 520px;
+  margin-bottom: 28px;
+}
+
+/* FEATURES */
+.hair-oil-features {
+  margin-bottom: 36px;
+}
+
+.feature-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.feature-row i {
+  font-size: 16px;
+  color: #7FAF90;
+}
+
+.feature-row span {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.95rem;
+  color: #4A4A4A;
+}
+
+/* BUTTON */
+.hair-oil-btn {
+  background-color: #8B6F4E;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 32px;
+  font-size: 0.95rem;
+  font-family: 'Poppins', sans-serif;
+  transition: background-color 0.3s ease;
+}
+
+.hair-oil-btn:hover {
+  background-color: #6F563D;
+}
+.hair-oil-modal-header {
+  background-color: #FDF8F3;
+  border-bottom: none;
+}
+
+.hair-oil-modal-header .modal-title {
+  font-family: 'Playfair Display', serif;
+  color: #2E2E2E;
+  font-weight: 600;
+}
+
+.hair-oil-modal-body {
+  font-family: 'Poppins', sans-serif;
+  color: #4A4A4A;
+}
+
+.modal-section-title {
+  color: #8B6F4E;
+  font-weight: 500;
+  margin-top: 20px;
+  margin-bottom: 6px;
+}
+
+.hair-oil-modal-body ul {
+  padding-left: 18px;
+}
+
+.hair-oil-modal-body ul li {
+  margin-bottom: 6px;
+}
